@@ -1,0 +1,86 @@
+repo: Nason/cms-partd-geography-drug-database
+file: cms-partd-geography-drug.duckdb
+pretty_name: CMS Medicare Part D Prescribers by Geography and Drug, CY2013-2024
+license: other
+license_name: us-government-works-cms-notices
+license_link: https://www.usa.gov/government-works
+tags: [medicare, part-d, cms, prescription-drugs, drug-names, drug-spending, opioids, healthcare, public-data, duckdb]
+size_category: 1M<n<10M
+alias: db
+intro: |
+  Complete official public CMS files of the dataset family **"Medicare Part D
+  Prescribers - by Geography and Drug"** for all 12 calendar years 2013-2024:
+  1,351,209 rows, one physical table per annual edition
+  (`prescribers_by_geography_and_drug_2013` ... `_2024`) plus the
+  `prescribers_by_geography_and_drug` UNION ALL BY NAME view and the `sources`
+  pin table.
+  [Official CMS source](https://data.cms.gov/provider-summary-by-type-of-service/medicare-part-d-prescribers/medicare-part-d-prescribers-by-geography-and-drug)
+  · [methodology](https://data.cms.gov/sites/default/files/2026-05/MUP_DPR_RY26_20260421_Methodology_508.pdf).
+
+  Grain: one row per **geography level x geography code x published drug
+  identity** (`Prscrbr_Geo_Lvl` National/State, `Prscrbr_Geo_Cd` blank or
+  state FIPS, `Brnd_Name`, `Gnrc_Name`) per calendar-year table; the
+  candidate key was checked in every edition (see the card notes for the
+  verified result). Measures: prescriber, claim, 30-day-fill and beneficiary
+  counts, gross drug cost, and LIS / non-LIS aggregate beneficiary
+  cost-sharing, for all beneficiaries and the 65+ subgroup, plus Y/N
+  opioid / long-acting opioid / antibiotic / antipsychotic drug-class flags.
+  All source columns are exact VARCHAR copies; row provenance `source_year`
+  and `source_dataset_id` appended. Gzipped source CSVs and SHA-256 receipts
+  are under `sources/`; in-database pins in the `sources` table.
+quick_start_sql: |
+  SELECT Brnd_Name, Gnrc_Name,
+         CAST(Tot_Clms AS BIGINT) AS claims,
+         round(CAST(Tot_Drug_Cst AS DOUBLE)) AS gross_drug_cost_usd
+  FROM db.prescribers_by_geography_and_drug_2024
+  WHERE Prscrbr_Geo_Lvl = 'National' AND Tot_Clms <> ''
+  ORDER BY claims DESC LIMIT 10;
+footer: |
+  ## Coverage
+
+  CY2013-2024, the complete set of annual editions in the official catalog at
+  build time (no CY2025 edition exists yet). Version tags (e.g. RY21_P04_V10
+  for 2013-2019, RY26_P04_V10 for 2024) and SHA-256 hashes are pinned per
+  edition in the `sources` table. These summaries are aggregated from ALL
+  Part D PDE data (not from the suppression-redacted provider-drug detail
+  file), so national totals here are the appropriate year-level controls.
+
+  ## Caveats
+
+  - **Suppression.** Values of 1-10 are primary-suppressed to blank ('');
+    `GE65_Sprsn_Flag` / `GE65_Bene_Sprsn_Flag` use '*' (primary) and '#'
+    (counter-suppression). Blanks are never NULL and never zero; do not
+    impute or difference them out.
+  - **All source columns are VARCHAR.** Cast explicitly for arithmetic.
+    `Prscrbr_Geo_Cd` is blank for National rows and a state FIPS otherwise.
+  - **Beneficiary and prescriber counts are not additive** across drugs
+    (the same person appears under many drugs). Claim counts and costs are
+    additive.
+  - **Gross cost caveat.** `Tot_Drug_Cst` includes amounts paid by Medicare,
+    plans, beneficiaries and third parties, with no manufacturer rebates/DIR
+    netted out. `LIS_Bene_Cst_Shr`/`NonLIS_Bene_Cst_Shr` are the beneficiary
+    cost-sharing components, not plan or Medicare payments.
+  - **Drug names.** `Brnd_Name`/`Gnrc_Name` were assigned by CMS by linking
+    PDE NDCs to a commercially available drug information database and are
+    republished verbatim from the CMS public files; PDEs whose NDC did not
+    match that database are excluded by CMS. No NDC-level or brand-to-NDC
+    mapping is included, and none should be inferred from this file.
+    Spelling/case variants of drug names across years are the source's.
+
+  ## Related Part D releases (same conventions)
+
+  - [`Nason/cms-partd-prescribers-database`](https://huggingface.co/datasets/Nason/cms-partd-prescribers-database)
+    — prescriber-level summaries CY2013-2024 (one row per NPI).
+  - [`Nason/cms-partd-provider-drug-database`](https://huggingface.co/datasets/Nason/cms-partd-provider-drug-database)
+    — prescriber x drug name detail (join on `Brnd_Name`, `Gnrc_Name`,
+    `source_year`).
+
+  ## License and citation
+
+  CMS public use file: a United States government work (public domain,
+  https://www.usa.gov/government-works); no CMS endorsement implied. Drug
+  brand/generic name strings originate from CMS's NDC linkage to a commercial
+  drug information database and are republished exactly as CMS publishes them.
+  Cite: Centers for Medicare & Medicaid Services, "Medicare Part D Prescribers
+  - by Geography and Drug," data.cms.gov. Build pipeline and documentation:
+  https://github.com/ian-nason/cms-partd-geography-drug-database
