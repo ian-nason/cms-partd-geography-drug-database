@@ -1,0 +1,16 @@
+Independent anonymous verification at pinned revision 829ce51aed3e0005d3bf597d57b5e6010f5113c2
+(attach URL in release-manifest.json; no HF token in environment)
+
+python (uv run --with datapond==0.1.8 --with "duckdb<2.1" -> duckdb 2.0.1), 2026-12-23 UTC:
+  non-underscore base tables: 13 (12 year tables + sources)
+  prescribers_by_geography_and_drug view: 1,351,209 rows
+  sources: 12 rows, years 2013..2024
+  quick-start spot: top national drug by claims 2024 = Atorvastatin Calcium, 73,326,209 claims
+
+R (env -i Rscript, duckdb 1.5.5, remote httpfs ATTACH), 2026-12-23 UTC:
+  prescribers_by_geography_and_drug view: 1,351,209 rows
+  sources: 12 rows, years 2013..2024
+
+Pre-upload reader checks (datapond-build check_readers, in release-manifest.json):
+  python duckdb 1.5.1 OK, R duckdb 1.5.5 OK (13 base tables, first table rows 106,757)
+Live card front matter verified post-publish: viewer: false present at the pinned revision.

@@ -1,0 +1,53 @@
+{
+ "status": "passed",
+ "table": "prescribers_by_geography_and_drug_2021",
+ "year": 2021,
+ "version_tag": "RY23_P04_V10",
+ "rows": 114891,
+ "source_sha256": "e345008b016df5d1e7362f82a0139a57f2d42ceae8f37c3ddc981168c9286535",
+ "source_bytes": 13917671,
+ "bytes_were_pinned": false,
+ "gzip_sha256": "a09bd40cd8f59018bd7bb805c26127fd640fcf7955f726545c4af1bb87d1f1b8",
+ "gzip_bytes": 5064235,
+ "raw_csv_retained": false,
+ "api_stats_at_build": {
+  "found_rows": 114891,
+  "total_rows": 114891
+ },
+ "rows_match_frozen_plan": true,
+ "full_cell_equality": true,
+ "candidate_key": [
+  "Prscrbr_Geo_Lvl",
+  "Prscrbr_Geo_Cd",
+  "Brnd_Name",
+  "Gnrc_Name"
+ ],
+ "candidate_key_unique": true,
+ "duplicate_census": null,
+ "blank_cells": {
+  "Prscrbr_Geo_Lvl": 0,
+  "Prscrbr_Geo_Cd": 3567,
+  "Prscrbr_Geo_Desc": 0,
+  "Brnd_Name": 0,
+  "Gnrc_Name": 0,
+  "Tot_Prscrbrs": 0,
+  "Tot_Clms": 0,
+  "Tot_30day_Fills": 0,
+  "Tot_Drug_Cst": 0,
+  "Tot_Benes": 21890,
+  "GE65_Sprsn_Flag": 94060,
+  "GE65_Tot_Clms": 20831,
+  "GE65_Tot_30day_Fills": 20831,
+  "GE65_Tot_Drug_Cst": 20831,
+  "GE65_Bene_Sprsn_Flag": 66271,
+  "GE65_Tot_Benes": 48620,
+  "LIS_Bene_Cst_Shr": 0,
+  "NonLIS_Bene_Cst_Shr": 0,
+  "Opioid_Drug_Flag": 0,
+  "Opioid_LA_Drug_Flag": 0,
+  "Antbtc_Drug_Flag": 0,
+  "Antpsyct_Drug_Flag": 0
+ },
+ "null_cells_in_source_columns": 0,
+ "checked_utc": "2026-12-23T01:59:13Z"
+}

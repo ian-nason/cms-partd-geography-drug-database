@@ -1,0 +1,34 @@
+{
+ "coverage_years": [
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "total_rows_year_tables": 1351209,
+ "per_table_rows": {
+  "prescribers_by_geography_and_drug_2013": 106757,
+  "prescribers_by_geography_and_drug_2014": 107432,
+  "prescribers_by_geography_and_drug_2015": 109032,
+  "prescribers_by_geography_and_drug_2016": 109640,
+  "prescribers_by_geography_and_drug_2017": 110802,
+  "prescribers_by_geography_and_drug_2018": 113607,
+  "prescribers_by_geography_and_drug_2019": 114645,
+  "prescribers_by_geography_and_drug_2020": 115410,
+  "prescribers_by_geography_and_drug_2021": 114891,
+  "prescribers_by_geography_and_drug_2022": 115396,
+  "prescribers_by_geography_and_drug_2023": 115936,
+  "prescribers_by_geography_and_drug_2024": 117661
+ },
+ "sources_rows": 12,
+ "family_view": "prescribers_by_geography_and_drug",
+ "finalized_utc": "2026-12-23T01:59:24Z"
+}

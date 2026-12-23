@@ -1,0 +1,6 @@
+{
+ "git_commit": null,
+ "command": "/home/inason/datapond-maintenance/cms-partd-geography-drug/build_database.py --workdir /home/inason/datapond-scratch/run-20261222-fable/cms-partd/work/geo --all --finalize --build-receipt-out /home/inason/datapond-maintenance/cms-partd-geography-drug/evidence/build-receipt.json",
+ "environment": "python 3.12.3, duckdb 1.5.1, Linux x86_64",
+ "built_at": "2026-12-23T01:59:24Z"
+}

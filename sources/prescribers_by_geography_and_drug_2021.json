@@ -1,0 +1,10 @@
+{
+ "url": "https://data.cms.gov/sites/default/files/2023-04/3d3ebd5b-b4bf-45b4-876d-afa7916d1b72/MUP_DPR_RY23_P04_V10_DY21_Geo.csv",
+ "bytes": 13917671,
+ "sha256": "e345008b016df5d1e7362f82a0139a57f2d42ceae8f37c3ddc981168c9286535",
+ "retrieved_utc": "2026-12-23T01:59:10Z",
+ "completed_utc": "2026-12-23T01:59:11Z",
+ "bytes_were_pinned": false,
+ "gzip_sha256": "a09bd40cd8f59018bd7bb805c26127fd640fcf7955f726545c4af1bb87d1f1b8",
+ "gzip_bytes": 5064235
+}

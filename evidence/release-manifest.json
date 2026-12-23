@@ -1,0 +1,277 @@
+{
+  "attach_file": "cms-partd-geography-drug.duckdb",
+  "build": {
+    "built_at": "2026-12-23T01:59:24Z",
+    "command": "/home/inason/datapond-maintenance/cms-partd-geography-drug/build_database.py --workdir /home/inason/datapond-scratch/run-20261222-fable/cms-partd/work/geo --all --finalize --build-receipt-out /home/inason/datapond-maintenance/cms-partd-geography-drug/evidence/build-receipt.json",
+    "environment": "python 3.12.3, duckdb 1.5.1, Linux x86_64",
+    "git_commit": null
+  },
+  "coverage": {
+    "data_date_range": "CY2013..CY2024 (12 annual editions)",
+    "last_rebuilt": "2026-12-23"
+  },
+  "dataset_id": "cms-partd-geography-drug",
+  "dictionary_file": "DICTIONARY.md",
+  "files": [
+    {
+      "bytes": 57946112,
+      "name": "cms-partd-geography-drug.duckdb",
+      "role": "database",
+      "sha256": "948c526b251c5cb58465c9af44dfd2ec95f6e59fc35c01889a8f07e6b6bd8122"
+    },
+    {
+      "bytes": 24147,
+      "name": "DICTIONARY.md",
+      "role": "dictionary",
+      "sha256": "24debec096adc93eb7b9cf6177baf9cf0e7b6077d6c71d67503224919696261d"
+    }
+  ],
+  "hf_repo": "Nason/cms-partd-geography-drug-database",
+  "manifest_version": 2,
+  "publication": {
+    "command": "tools/publish.py --db /home/inason/datapond-scratch/run-20261222-fable/cms-partd/work/geo/data/cms-partd-geography-drug.duckdb --coverage CY2013..CY2024 (12 annual editions)",
+    "environment": "python 3.12.3, duckdb 1.5.1, Linux x86_64",
+    "git_commit": "db5cbdb0ac9065dcb360332aef33d20f3088486a",
+    "published_at": "2026-12-23T02:55:23Z"
+  },
+  "reader_checks": {
+    "python": {
+      "base_tables": 13,
+      "duckdb": "1.5.1",
+      "first_table": "prescribers_by_geography_and_drug_2013",
+      "first_table_rows": 106757
+    },
+    "r": {
+      "base_tables": 13,
+      "duckdb": "1.5.5",
+      "first_table": "prescribers_by_geography_and_drug_2013",
+      "first_table_rows": 106757,
+      "rscript": "/home/inason/miniconda3/envs/datapond-r/bin/Rscript"
+    }
+  },
+  "rights": {
+    "license": "other",
+    "license_link": "https://www.usa.gov/government-works",
+    "license_name": "us-government-works-cms-notices"
+  },
+  "schema": {
+    "table_rows": {
+      "prescribers_by_geography_and_drug_2013": 106757,
+      "prescribers_by_geography_and_drug_2014": 107432,
+      "prescribers_by_geography_and_drug_2015": 109032,
+      "prescribers_by_geography_and_drug_2016": 109640,
+      "prescribers_by_geography_and_drug_2017": 110802,
+      "prescribers_by_geography_and_drug_2018": 113607,
+      "prescribers_by_geography_and_drug_2019": 114645,
+      "prescribers_by_geography_and_drug_2020": 115410,
+      "prescribers_by_geography_and_drug_2021": 114891,
+      "prescribers_by_geography_and_drug_2022": 115396,
+      "prescribers_by_geography_and_drug_2023": 115936,
+      "prescribers_by_geography_and_drug_2024": 117661,
+      "sources": 12
+    },
+    "tables": 13,
+    "technical_tables_excluded": [
+      "_columns",
+      "_metadata"
+    ],
+    "total_rows": 1351221,
+    "views": [
+      "prescribers_by_geography_and_drug"
+    ]
+  },
+  "sources": {
+    "data_dictionary": "https://data.cms.gov/resources/medicare-part-d-prescribers-by-geography-and-drug-data-dictionary",
+    "dataset_family": "CMS Medicare Part D Prescribers - by Geography and Drug, CY2013-2024 (12 annual public-use editions; complete official history at freeze time)",
+    "files": [
+      {
+        "api_id": "9aec2a70-4ef2-438a-bc35-1747fe2492c9",
+        "api_id_alias": null,
+        "csv_bytes": 12937088,
+        "csv_sha256": "4c374c259f2e23c6ab580d9ee9559613f30e7cf4ae9a5f8cb8a3449662c547dd",
+        "gzip_bytes": 4660225,
+        "gzip_sha256": "f1535a3564543def8e3e12371bc226062dde229f5258562f9cac0b745bf1809e",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2013.csv.gz",
+        "retrieved_utc": "2026-12-23T01:58:42Z",
+        "table": "prescribers_by_geography_and_drug_2013",
+        "url": "https://data.cms.gov/sites/default/files/2021-08/MUP_DPR_RY21_P04_V10_DY13_Geo_0.csv",
+        "version_tag": "RY21_P04_V10",
+        "year": 2013
+      },
+      {
+        "api_id": "63099eb4-6c9e-4fec-8c9e-b6b132f1b7f4",
+        "api_id_alias": null,
+        "csv_bytes": 13048757,
+        "csv_sha256": "a9ae8dc7adfeacfaf27a2764c910b156a820efed19f2a8722f9550eaa84ed177",
+        "gzip_bytes": 4697790,
+        "gzip_sha256": "6b1853305676f5e3119e3565a845aea14fb27efd6271edf92918fcc2a036563c",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2014.csv.gz",
+        "retrieved_utc": "2026-12-23T01:58:45Z",
+        "table": "prescribers_by_geography_and_drug_2014",
+        "url": "https://data.cms.gov/sites/default/files/2021-08/MUP_DPR_RY21_P04_V10_DY14_Geo_0.csv",
+        "version_tag": "RY21_P04_V10",
+        "year": 2014
+      },
+      {
+        "api_id": "73748d0b-2acb-420a-ac66-27d8e238fdc8",
+        "api_id_alias": null,
+        "csv_bytes": 13242210,
+        "csv_sha256": "a80dabcd5c6d34d49fe7ec0c70a8fe18994636c70e766b1ac095f7ce10d55f33",
+        "gzip_bytes": 4773210,
+        "gzip_sha256": "90704f29d5cf8dbd19e140e12f66b1651d65c019ca3eaccdfd94f2894b9460fd",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2015.csv.gz",
+        "retrieved_utc": "2026-12-23T01:58:50Z",
+        "table": "prescribers_by_geography_and_drug_2015",
+        "url": "https://data.cms.gov/sites/default/files/2021-08/MUP_DPR_RY21_P04_V10_DY15_Geo_0.csv",
+        "version_tag": "RY21_P04_V10",
+        "year": 2015
+      },
+      {
+        "api_id": "c5b3c840-5eb2-4e4c-ac35-c30995dcb051",
+        "api_id_alias": null,
+        "csv_bytes": 13351857,
+        "csv_sha256": "c4e1dcf7df052f8061ea8aae4775cfaa231699f1ae35d2da4a767e3bc03242f5",
+        "gzip_bytes": 4816002,
+        "gzip_sha256": "8167176c6199fc9642bd5560d98f3825f0927f12d526e577f72f609e1529a5e3",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2016.csv.gz",
+        "retrieved_utc": "2026-12-23T01:58:53Z",
+        "table": "prescribers_by_geography_and_drug_2016",
+        "url": "https://data.cms.gov/sites/default/files/2021-08/MUP_DPR_RY21_P04_V10_DY16_Geo_0.csv",
+        "version_tag": "RY21_P04_V10",
+        "year": 2016
+      },
+      {
+        "api_id": "7863e41c-3f6f-4889-93a8-be65e9f3d073",
+        "api_id_alias": null,
+        "csv_bytes": 13529621,
+        "csv_sha256": "155212b8ec0e143728dc6be7df23a5d58335406bde6f44f7b16ebd8a3f316633",
+        "gzip_bytes": 4880991,
+        "gzip_sha256": "02aa467e1560d20ba6bc84f3a597caccc069d7817170536c5a355231676b453c",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2017.csv.gz",
+        "retrieved_utc": "2026-12-23T01:58:56Z",
+        "table": "prescribers_by_geography_and_drug_2017",
+        "url": "https://data.cms.gov/sites/default/files/2024-02/efe83dea-bdce-457f-b8b3-fe3b8e9e0c33/MUP_DPR_RY21_P04_V10_DY17_Geo.csv",
+        "version_tag": "RY21_P04_V10",
+        "year": 2017
+      },
+      {
+        "api_id": "b083c9b6-b841-4676-8d0a-fb03ee1431a1",
+        "api_id_alias": null,
+        "csv_bytes": 13891724,
+        "csv_sha256": "ceae64852d4997c7d02bac64cc251861c5d897e0cd0a3b83c7b6ebc56c3d4123",
+        "gzip_bytes": 5010642,
+        "gzip_sha256": "5e1ef2407ad8c752fa1297e0fae0cd75f9af34c105fa6a616980cc8be1ea2379",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2018.csv.gz",
+        "retrieved_utc": "2026-12-23T01:58:59Z",
+        "table": "prescribers_by_geography_and_drug_2018",
+        "url": "https://data.cms.gov/sites/default/files/2021-08/MUP_DPR_RY21_P04_V10_DY18_Geo.csv",
+        "version_tag": "RY21_P04_V10",
+        "year": 2018
+      },
+      {
+        "api_id": "73a6335e-f16f-4c81-a84b-6b5a986e2bf8",
+        "api_id_alias": null,
+        "csv_bytes": 14012690,
+        "csv_sha256": "d87977e5aed2ba7c862165bba0a32e844823ecd1f8cbeebe52a8bcd4f1892e01",
+        "gzip_bytes": 5059824,
+        "gzip_sha256": "74db2176127b762a849352fb8445eb16f1d6d7fdcda1deeb926b4c520f68ee30",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2019.csv.gz",
+        "retrieved_utc": "2026-12-23T01:59:03Z",
+        "table": "prescribers_by_geography_and_drug_2019",
+        "url": "https://data.cms.gov/sites/default/files/2021-08/MUP_DPR_RY21_P04_V10_DY19_Geo.csv",
+        "version_tag": "RY21_P04_V10",
+        "year": 2019
+      },
+      {
+        "api_id": "83891e77-99cf-4865-b60a-97703b916e09",
+        "api_id_alias": null,
+        "csv_bytes": 14111847,
+        "csv_sha256": "28a7f5558435ac99cb98b113ad054e54cb4fa487b623ae55dc89f6b152a9f57b",
+        "gzip_bytes": 5097335,
+        "gzip_sha256": "8d96cd8912a96be98060711e1a030eae9f3628201f6b6c920561add1f5d05c4e",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2020.csv.gz",
+        "retrieved_utc": "2026-12-23T01:59:06Z",
+        "table": "prescribers_by_geography_and_drug_2020",
+        "url": "https://data.cms.gov/sites/default/files/2022-07/ca71b7df-4d48-4c2d-aded-2ca22285739c/MUP_DPR_RY22_P04_V10_DY20_Geo.csv",
+        "version_tag": "RY22_P04_V10",
+        "year": 2020
+      },
+      {
+        "api_id": "7dda2a9d-034a-446a-b4b3-e1254e0127b2",
+        "api_id_alias": null,
+        "csv_bytes": 13917671,
+        "csv_sha256": "e345008b016df5d1e7362f82a0139a57f2d42ceae8f37c3ddc981168c9286535",
+        "gzip_bytes": 5064235,
+        "gzip_sha256": "a09bd40cd8f59018bd7bb805c26127fd640fcf7955f726545c4af1bb87d1f1b8",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2021.csv.gz",
+        "retrieved_utc": "2026-12-23T01:59:10Z",
+        "table": "prescribers_by_geography_and_drug_2021",
+        "url": "https://data.cms.gov/sites/default/files/2023-04/3d3ebd5b-b4bf-45b4-876d-afa7916d1b72/MUP_DPR_RY23_P04_V10_DY21_Geo.csv",
+        "version_tag": "RY23_P04_V10",
+        "year": 2021
+      },
+      {
+        "api_id": "1fc57194-a51d-4864-aee6-de0889488151",
+        "api_id_alias": null,
+        "csv_bytes": 14020859,
+        "csv_sha256": "a26588a60a1e6dbb1d39b83d750ed68029b76d35bb08bd72a418172eca867f87",
+        "gzip_bytes": 5107863,
+        "gzip_sha256": "4c0dd472cd297274eb2777ce728fc47aa16d09ea186405df326d61d4ce02e84b",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2022.csv.gz",
+        "retrieved_utc": "2026-12-23T01:59:13Z",
+        "table": "prescribers_by_geography_and_drug_2022",
+        "url": "https://data.cms.gov/sites/default/files/2024-05/410ed206-d782-4dba-b442-6bcd45ae2016/MUP_DPR_RY24_P04_V10_DY22_Geo.csv",
+        "version_tag": "RY24_P04_V10",
+        "year": 2022
+      },
+      {
+        "api_id": "3463648b-1971-478d-84ca-80cadc758153",
+        "api_id_alias": null,
+        "csv_bytes": 14091098,
+        "csv_sha256": "876ff262c8a3eb0b8fca312f2004f14d42a8bfd01829e0695d64e34b5191f4f8",
+        "gzip_bytes": 5140844,
+        "gzip_sha256": "d6e63d204c1815634b2fca4438416cce6722c315e056aa69e38692eb6de6546a",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2023.csv.gz",
+        "retrieved_utc": "2026-12-23T01:59:16Z",
+        "table": "prescribers_by_geography_and_drug_2023",
+        "url": "https://data.cms.gov/sites/default/files/2025-04/9fe6b8a6-0cb9-4b7c-9760-87800da010a8/MUP_DPR_RY25_P04_V10_DY23_Geo.csv",
+        "version_tag": "RY25_P04_V10",
+        "year": 2023
+      },
+      {
+        "api_id": "c8ea3f8e-3a09-4fea-86f2-8902fb4b0920",
+        "api_id_alias": "9b4c142c-69cc-4a96-a09a-7cf2ba7f5816",
+        "csv_bytes": 14255746,
+        "csv_sha256": "c84a834ffb34fa1e46c6b8566d1e89d87f40390120393342e050f7203ef3ed68",
+        "gzip_bytes": 5204503,
+        "gzip_sha256": "defabd233339e13b7a56e744ff094a864135427ab9ab14627016edc535fe7b5b",
+        "path_in_repo": "sources/prescribers_by_geography_and_drug_2024.csv.gz",
+        "retrieved_utc": "2026-12-23T01:59:19Z",
+        "table": "prescribers_by_geography_and_drug_2024",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/3e80b44e-5a87-4414-959a-b6a7c8c18720/MUP_DPR_RY26_P04_V10_DY24_Geo.csv",
+        "version_tag": "RY26_P04_V10",
+        "year": 2024
+      }
+    ],
+    "methodology": "https://data.cms.gov/sites/default/files/2026-05/MUP_DPR_RY26_20260421_Methodology_508.pdf",
+    "note": "Raw CSVs were hashed, fully validated cell-for-cell against the loaded tables, gzipped to sources/<table>.csv.gz and then deleted; the SHA-256 of every raw CSV and of every gzip is in sources/<table>.json and in the in-database sources table.",
+    "raw_csvs_retained": false
+  },
+  "verified": {
+    "data_revision": "3a17a85584f2cad48923768614c1606f19d162b1",
+    "methods": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "README.md": "git-blob-sha1",
+      "cms-partd-geography-drug.duckdb": "lfs-sha256",
+      "release-manifest.json": "git-blob-sha1"
+    },
+    "revision": "829ce51aed3e0005d3bf597d57b5e6010f5113c2",
+    "urls": {
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/cms-partd-geography-drug-database/resolve/829ce51aed3e0005d3bf597d57b5e6010f5113c2/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/cms-partd-geography-drug-database/resolve/829ce51aed3e0005d3bf597d57b5e6010f5113c2/README.md",
+      "cms-partd-geography-drug.duckdb": "https://huggingface.co/datasets/Nason/cms-partd-geography-drug-database/resolve/829ce51aed3e0005d3bf597d57b5e6010f5113c2/cms-partd-geography-drug.duckdb",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/cms-partd-geography-drug-database/resolve/829ce51aed3e0005d3bf597d57b5e6010f5113c2/release-manifest.json"
+    },
+    "verified_at": "2026-12-23T02:55:43Z"
+  }
+}

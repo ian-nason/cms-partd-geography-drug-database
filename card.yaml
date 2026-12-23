@@ -19,9 +19,8 @@ intro: |
 
   Grain: one row per **geography level x geography code x published drug
   identity** (`Prscrbr_Geo_Lvl` National/State, `Prscrbr_Geo_Cd` blank or
-  state FIPS, `Brnd_Name`, `Gnrc_Name`) per calendar-year table; the
-  candidate key was checked in every edition (see the card notes for the
-  verified result). Measures: prescriber, claim, 30-day-fill and beneficiary
+  state FIPS, `Brnd_Name`, `Gnrc_Name`) per calendar-year table, **verified unique in
+  every edition**. Measures: prescriber, claim, 30-day-fill and beneficiary
   counts, gross drug cost, and LIS / non-LIS aggregate beneficiary
   cost-sharing, for all beneficiaries and the 65+ subgroup, plus Y/N
   opioid / long-acting opioid / antibiotic / antipsychotic drug-class flags.
